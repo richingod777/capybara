@@ -1,0 +1,6 @@
+{
+  "name": "卡皮巴拉樂園島",
+  "description": "給 4 歲小朋友與大人一起玩的療癒系卡皮巴拉小島遊戲樂園，包含餵食、換裝、翻牌、音樂、AI 睡前故事與溫泉疊疊樂。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
